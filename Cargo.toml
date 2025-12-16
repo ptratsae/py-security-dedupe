@@ -1,0 +1,22 @@
+[package]
+name = "py-security-dedupe"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+serde_json = "1.0.145"
+serde = { version = "1.0.228", features = ["derive"] }
+clap = { version = "4.5", features = ["derive"] }
+toml = "0.9.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+thiserror = "2.0.17"
+strum = { version = "0.27", features = ["derive"] }
+anyhow = "1.0.100"
+chrono = "0.4.42"
+uuid = { version = "1.0", features = ["serde", "v4"] }
+fs = "0.0.5"
+strsim = "0.11.1"
+reqwest = { version = "0.12", features = ["blocking", "json"] }
+tokio = { version = "1", features = ["full"] }
+dotenvy = "0.15"

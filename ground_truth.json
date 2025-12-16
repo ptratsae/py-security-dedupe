@@ -1,0 +1,118 @@
+{
+  "vulnerabilities": [
+    {
+      "file_path": "advanced_scenarios.py",
+      "start_line": 15,
+      "cwe_id": 78,
+      "description": "Command Injection (exec + os.system)"
+    },
+    {
+      "file_path": "advanced_scenarios.py",
+      "start_line": 23,
+      "cwe_id": 502,
+      "description": "Insecure Deserialization (pickle)"
+    },
+    {
+      "file_path": "advanced_scenarios.py",
+      "start_line": 26,
+      "cwe_id": 502,
+      "description": "Insecure Deserialization (yaml)"
+    },
+    {
+      "file_path": "advanced_scenarios.py",
+      "start_line": 38,
+      "cwe_id": 22,
+      "description": "Path Traversal (open)"
+    },
+    {
+      "file_path": "advanced_scenarios.py",
+      "start_line": 43,
+      "cwe_id": 22,
+      "description": "Path Traversal (os.remove)"
+    },
+    {
+      "file_path": "advanced_scenarios.py",
+      "start_line": 50,
+      "cwe_id": 78,
+      "description": "Command Injection (subprocess shell=True)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 16,
+      "cwe_id": 798,
+      "description": "Hardcoded Secret (API_KEY)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 20,
+      "cwe_id": 798,
+      "description": "Hardcoded Secret (db_password)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 37,
+      "cwe_id": 89,
+      "description": "SQL Injection (f-string)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 49,
+      "cwe_id": 89,
+      "description": "SQL Injection (concatenation)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 64,
+      "cwe_id": 78,
+      "description": "Command Injection (exec)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 68,
+      "cwe_id": 78,
+      "description": "Command Injection (exec with input)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 71,
+      "cwe_id": 393,
+      "description": "Broad Exception (pass)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 84,
+      "cwe_id": 327,
+      "description": "Weak Cryptography (RSA 1024)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 90,
+      "cwe_id": 327,
+      "description": "Weak Cryptography (DSA 1024)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 96,
+      "cwe_id": 327,
+      "description": "Weak Cryptography (EC SECT163R2)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 102,
+      "cwe_id": 327,
+      "description": "Weak Cryptography (PyCrypto RSA)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 103,
+      "cwe_id": 327,
+      "description": "Weak Cryptography (PyCrypto DSA)"
+    },
+    {
+      "file_path": "flask_app.py",
+      "start_line": 110,
+      "cwe_id": 215,
+      "description": "Debug Mode Enabled"
+    }
+  ]
+}

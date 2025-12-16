@@ -1,0 +1,27 @@
+# General settings
+severity = "info"
+analyzers = ["bandit", "semgrep"]
+verbose = true
+
+# Input settings
+input_path = "./python_code_to_test_with/src/examples/shelve_open.py"
+
+# Output settings
+output_format = "json"
+output_path = "./deduped_reports/"
+
+# Analyzer commands
+bandit_command = "uv run bandit"
+semgrep_command = "uv run semgrep"
+
+# Deterministic deduplication settings
+line_tolerance = 3
+text_similarity_threshold = 0.1
+
+# LLM deduplication settings
+use_llm_deduper = false
+# llm_prompt = """You are a security expert. Group these findings if they represent the same root cause vulnerability."""
+llm_prompt = """You are a security expert. Group these findings if they represent a single vulnerability."""
+
+# Sorting
+sort_by = "severity"
